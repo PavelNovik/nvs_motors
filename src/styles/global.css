@@ -654,7 +654,7 @@ main:focus {
 .hero__inner {
   display: grid;
   /* видео-фон: правая часть экрана свободна — там «разбирается» машина */
-  grid-template-columns: minmax(0, 0.62fr) minmax(0, 0.38fr);
+  grid-template-columns: minmax(0, 1.25fr) minmax(0, 0.75fr);
   align-items: center;
   gap: 40px;
 }
