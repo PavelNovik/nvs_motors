@@ -54,11 +54,6 @@ export default function Hero() {
             <OpenStatus />
           </div>
         </div>
-
-        <div className="hero__emblem" data-reveal aria-hidden="true">
-          <div className="hero__ring" />
-          <img src="/logo.webp" alt="" width="900" height="596" />
-        </div>
       </div>
       <a className="hero__scroll" href="#services" aria-label={h.scroll}>
         <Icon name="chevron" />
